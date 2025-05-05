@@ -1,40 +1,30 @@
 public class BankAccount {
-    // Attributes
-    private String accountNumber;
-    private String ownerName;
-    private double balance;
+    // Variables
+    int accountNumber;
+    String ownerName;
+    double balance;
 
     // Constructor
-    public BankAccount(String accountNumber, String ownerName, double balance) {
-        this.accountNumber = accountNumber;
-        this.ownerName = ownerName;
-        this.balance = balance;
+    public BankAccount(int accNumber, String owner, double initialBalance) {
+        accountNumber = accNumber;
+        ownerName = owner;
+        balance = initialBalance;
     }
 
     // Deposit method
     public void deposit(double amount) {
-        if (amount > 0) {
-            balance += amount;
-            System.out.println("Deposited: " + amount);
-        } else {
-            System.out.println("Deposit amount must be positive.");
-        }
+        balance += amount;
     }
 
     // Withdraw method
     public void withdraw(double amount) {
-        if (amount > 0 && amount <= balance) {
-            balance -= amount;
-            System.out.println("Withdrawn: " + amount);
-        } else {
-            System.out.println("Invalid withdraw amount or insufficient balance.");
-        }
+        balance -= amount;
     }
 
-    // Method to print account details
-    public void printAccountInfo() {
+    // Display method
+    public void showDetails() {
         System.out.println("AccountDemo Number: " + accountNumber);
         System.out.println("Owner Name: " + ownerName);
-        System.out.println("Balance: " + balance);
+        System.out.println("Current Balance: " + balance);
     }
 }
