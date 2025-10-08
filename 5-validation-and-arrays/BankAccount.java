@@ -1,3 +1,5 @@
+import java.util.ArrayList;
+
 public class BankAccount {
 
     private double balance;
@@ -8,6 +10,24 @@ public class BankAccount {
 
     public BankAccount() {
         this(0);
+    }
+
+    public static BankAccount createAccount(double balance) {
+        return new BankAccount(balance);
+    }
+
+    public static BankAccount findHighestBalanceAccount(BankAccount[] accounts) {
+        BankAccount highestBalance = accounts[0];
+        for (BankAccount account : accounts) {
+            if (account.getBalance() > highestBalance.getBalance()) {
+                highestBalance = account;
+            }
+        }
+        return highestBalance;
+    }
+
+    public static BankAccount findHighestBalanceAccount(ArrayList<BankAccount> accountArrayList) {
+        return findHighestBalanceAccount(accountArrayList.toArray(new BankAccount[0]));
     }
 
     public double getBalance() {
@@ -21,6 +41,10 @@ public class BankAccount {
         }
 
         this.balance = balance;
+    }
+
+    public BankAccount copy() {
+        return new BankAccount(balance);
     }
 
     public void deposit(double amount) {
