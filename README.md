@@ -66,6 +66,16 @@ Throws an exception when money is not enough.
 | [`Account.java`](7-custom-exception/Account.java) | Account that throws the exception |
 | [`WithdrawalTest.java`](7-custom-exception/WithdrawalTest.java) | Catches the exception |
 
+## 8-account-lists
+
+The same accounts in an array and in an ArrayList.
+
+| File | What it does |
+|---|---|
+| [`BankAccount.java`](8-account-lists/BankAccount.java) | Simple account that holds a balance |
+| [`AccountArray.java`](8-account-lists/AccountArray.java) | Stores accounts in an array and finds the highest balance |
+| [`AccountArrayList.java`](8-account-lists/AccountArrayList.java) | Stores accounts in an ArrayList |
+
 ## How to run
 
 Open a folder in the terminal, then:
